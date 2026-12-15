@@ -1,0 +1,319 @@
+{
+ "traceId": null,
+ "isSuccess": true,
+ "statusCode": 0,
+ "message": "عملیات با موفقیت انجام شد",
+ "data": {
+  "id": 1000001,
+  "title": "توسعه‌دهنده بک‌اند (Python & Django)",
+  "description": "<div dir=\"rtl\"><strong>شرح شغل و وظایف</strong><br>ما در SamplePay دنبال یک توسعه‌دهنده‌ی بک‌اند هستیم. این متن برای تست نوشته شده و آگهی واقعی نیست.<br><br><strong>مهارت‌ها:</strong><ul><li>تسلط به Python و Django</li><li>طراحی RESTful API</li><li>کار با PostgreSQL و Redis</li><li>آشنایی با Docker و Git</li></ul><strong>وظایف:</strong><ul><li>نگهداری سرویس‌های بک‌اند</li><li>نوشتن تست و رفع ایراد</li></ul></div>",
+  "version": 16,
+  "isPersian": true,
+  "insightApplicationCount": null,
+  "company": {
+   "id": 200,
+   "name": {
+    "titleFa": "پرداخت نمونه",
+    "titleEn": "Sample Pay Co"
+   },
+   "brand": {
+    "titleFa": "پرداخت نمونه",
+    "titleEn": ""
+   },
+   "description": {
+    "titleFa": "شرکت ساختگی برای تست",
+    "titleEn": ""
+   },
+   "productsOrServices": {
+    "titleFa": "",
+    "titleEn": ""
+   },
+   "shortDescription": {
+    "titleFa": "شرکت ساختگی برای تست",
+    "titleEn": ""
+   },
+   "establishmentYear": 1400,
+   "hasPicture": false,
+   "hasCsrBadge": false,
+   "website": "example.com",
+   "companyLink": "/companies/200/sample",
+   "logoUrl": null,
+   "headerImageLink": null,
+   "size": {
+    "id": 101,
+    "title": "زیر 10 نفر",
+    "titleFa": "زیر 10 نفر",
+    "titleEn": "Less than 10 employees"
+   },
+   "ownershipType": {
+    "id": 111,
+    "title": null,
+    "titleFa": "خصوصی",
+    "titleEn": "Privately held"
+   },
+   "companyType": {
+    "id": 109,
+    "title": null,
+    "titleFa": "شرکت ایرانی دارای مشتریان داخلی و خارجی",
+    "titleEn": "Iranian company dealing with Iranian and foreign customers"
+   },
+   "benefits": [
+    {
+     "id": 230,
+     "title": "ساعت کاری منعطف",
+     "titleFa": "ساعت کاری منعطف",
+     "titleEn": "Flexible working hours\r\n"
+    }
+   ],
+   "industries": [
+    {
+     "id": 38,
+     "title": null,
+     "titleFa": "سرمایه گذاری و مالی",
+     "titleEn": "Finance / Investment"
+    }
+   ],
+   "hasCompanyBranding": false,
+   "companyBrandingInfo": {
+    "hasBranding": false,
+    "hasStatistics": false,
+    "hasHireSteps": false,
+    "hasTeamMembers": false,
+    "hasSuccessStories": false,
+    "hasMedia": false
+   },
+   "hasAnyOtherActiveJobPosts": true,
+   "isGovernmentalCompany": false,
+   "companyScore": null
+  },
+  "location": {
+   "country": {
+    "id": 1065,
+    "title": null,
+    "titleFa": "ترکیه",
+    "titleEn": "Turkey"
+   },
+   "province": null,
+   "city": {
+    "citySize": 2,
+    "citySizeGroupId": 3,
+    "province": null,
+    "urlTitle": "",
+    "id": 11001,
+    "title": null,
+    "titleFa": "خارج کشور",
+    "titleEn": "Abroad"
+   },
+   "regionGroup": null,
+   "region": null
+  },
+  "userJobPostInfo": null,
+  "jobFairInfo": {
+   "isApplicable": true,
+   "isJobFair": false
+  },
+  "jobCategories": [
+   {
+    "id": 30,
+    "title": null,
+    "titleFa": "توسعه نرم افزار و برنامه نویسی",
+    "titleEn": "IT - Software Development (Web,Moblie,…)"
+   }
+  ],
+  "workType": {
+   "id": 120,
+   "title": null,
+   "titleFa": "تمام وقت",
+   "titleEn": "Full Time"
+  },
+  "seniorityLevel": {
+   "id": 172,
+   "title": null,
+   "titleFa": "کارشناس ارشد",
+   "titleEn": "Senior Specialist"
+  },
+  "salary": {
+   "id": 0,
+   "title": null,
+   "titleFa": "65 - 70 میلیون تومان",
+   "titleEn": "65 - 70 Million Tomans",
+   "max": 70,
+   "min": 65
+  },
+  "industry": {
+   "id": 38,
+   "title": "سرمایه گذاری و مالی",
+   "titleFa": "سرمایه گذاری و مالی",
+   "titleEn": "Finance / Investment"
+  },
+  "gender": {
+   "id": 133,
+   "title": null,
+   "titleFa": "تفاوتی ندارد",
+   "titleEn": "Men / Women"
+  },
+  "benefits": [
+   {
+    "id": 230,
+    "title": "ساعت کاری منعطف",
+    "titleFa": "ساعت کاری منعطف",
+    "titleEn": "Flexible working hours\r\n"
+   }
+  ],
+  "academicRequirements": [
+   {
+    "academicField": {
+     "id": 5,
+     "title": null,
+     "titleFa": "کامپیوتر / فناوری اطلاعات",
+     "titleEn": "Computer and IT"
+    },
+    "degreeLevel": {
+     "id": 2,
+     "title": null,
+     "titleFa": "کارشناسی",
+     "titleEn": "Bachelor"
+    }
+   }
+  ],
+  "softwareRequirements": [
+   {
+    "software": {
+     "id": 417,
+     "title": null,
+     "titleFa": "Redis",
+     "titleEn": "Redis"
+    },
+    "skill": {
+     "id": 124,
+     "title": "متوسط",
+     "titleFa": "متوسط",
+     "titleEn": "Intermediate"
+    }
+   },
+   {
+    "software": {
+     "id": 266,
+     "title": null,
+     "titleFa": "PostgreSQL",
+     "titleEn": "PostgreSQL"
+    },
+    "skill": {
+     "id": 123,
+     "title": "مقدماتی",
+     "titleFa": "مقدماتی",
+     "titleEn": "Basic"
+    }
+   },
+   {
+    "software": {
+     "id": 571,
+     "title": null,
+     "titleFa": "Docker",
+     "titleEn": "Docker"
+    },
+    "skill": {
+     "id": 124,
+     "title": "متوسط",
+     "titleFa": "متوسط",
+     "titleEn": "Intermediate"
+    }
+   },
+   {
+    "software": {
+     "id": 348,
+     "title": null,
+     "titleFa": "REST API",
+     "titleEn": "REST API"
+    },
+    "skill": {
+     "id": 124,
+     "title": "متوسط",
+     "titleFa": "متوسط",
+     "titleEn": "Intermediate"
+    }
+   },
+   {
+    "software": {
+     "id": 340,
+     "title": null,
+     "titleFa": "Git",
+     "titleEn": "Git"
+    },
+    "skill": {
+     "id": 124,
+     "title": "متوسط",
+     "titleFa": "متوسط",
+     "titleEn": "Intermediate"
+    }
+   },
+   {
+    "software": {
+     "id": 344,
+     "title": null,
+     "titleFa": "Django",
+     "titleEn": "Django"
+    },
+    "skill": {
+     "id": 124,
+     "title": "متوسط",
+     "titleFa": "متوسط",
+     "titleEn": "Intermediate"
+    }
+   },
+   {
+    "software": {
+     "id": 276,
+     "title": null,
+     "titleFa": "Python",
+     "titleEn": "Python"
+    },
+    "skill": {
+     "id": 124,
+     "title": "متوسط",
+     "titleFa": "متوسط",
+     "titleEn": "Intermediate"
+    }
+   }
+  ],
+  "languageRequirements": null,
+  "skills": [],
+  "workDays": "شنبه تا پنجشنبه",
+  "businessTrip": null,
+  "requiredRelatedExperienceYears": null,
+  "requiredAcademicHistory": null,
+  "requiredKnowledge": null,
+  "requiredAgeMin": null,
+  "requiredAgeMax": null,
+  "shouldDoneMilitaryService": false,
+  "isInternship": false,
+  "isRemote": true,
+  "suitableForDisabled": false,
+  "isUrgent": true,
+  "indexable": true,
+  "typeId": 1,
+  "linkOutAddress": null,
+  "labels": [
+   "امکان دورکاری"
+  ],
+  "isBlueCollarJob": false,
+  "hasSalaryHistogram": true,
+  "firstActivationTime": {
+   "passedDays": 41,
+   "beautifyFa": "41 روز پیش",
+   "beautifyEn": "41 days ago",
+   "date": "2026-11-02T21:28:48Z"
+  },
+  "activationTime": {
+   "passedDays": 21,
+   "beautifyFa": "21 روز پیش",
+   "beautifyEn": "21 days ago",
+   "date": "2026-11-22T21:28:50Z"
+  },
+  "expireTime": {
+   "date": "2027-01-01T21:28:48Z",
+   "daysLeftUntil": 19
+  },
+  "isExpired": false
+ }
+}

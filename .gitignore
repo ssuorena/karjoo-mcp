@@ -1,0 +1,7 @@
+node_modules
+dist
+*.db
+*.tgz
+.scratch
+.DS_Store
+.env*

@@ -1,0 +1,32 @@
+[
+ {
+  "id": 275,
+  "title": "Top Management / Director",
+  "title_farsi": "مدیر ارشد",
+  "slug": "top-management-director"
+ },
+ {
+  "id": 274,
+  "title": "Manager",
+  "title_farsi": "مدیر میانی",
+  "slug": "Manager-seniority"
+ },
+ {
+  "id": 273,
+  "title": "Experienced professional",
+  "title_farsi": "کارشناس ارشد / متخصص",
+  "slug": "experienced-professional"
+ },
+ {
+  "id": 272,
+  "title": "Junior Professional",
+  "title_farsi": "کارمند / کارشناس",
+  "slug": "junior-professional"
+ },
+ {
+  "id": 271,
+  "title": "Student / Fresh Graduate",
+  "title_farsi": "دانشجو / فارغ‌التحصیل",
+  "slug": "student-fresh-graduate"
+ }
+]

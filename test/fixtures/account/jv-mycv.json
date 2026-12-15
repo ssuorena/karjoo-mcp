@@ -1,0 +1,158 @@
+{
+ "traceId": null,
+ "isSuccess": true,
+ "statusCode": 0,
+ "message": "عملیات با موفقیت انجام شد",
+ "data": {
+  "id": 1001,
+  "totalWorkExperience": 4.5,
+  "cvCompletionPercentageFa": 95,
+  "cvCompletionPercentageEn": 60,
+  "firstNameFa": "مریم",
+  "firstNameEn": "Maryam",
+  "lastNameFa": "نمونه",
+  "lastNameEn": "Sample",
+  "city": {
+   "id": 320,
+   "titleFa": "تهران",
+   "titleEn": "Tehran",
+   "province": {
+    "id": 17,
+    "title": null,
+    "titleFa": "تهران",
+    "titleEn": "Tehran"
+   }
+  },
+  "workExperienceTitle": {
+   "titleFa": "توسعه‌دهنده بک‌اند در شرکت الف",
+   "titleEn": "Backend Developer at A"
+  },
+  "telephone": "02100000000",
+  "cellphone": "09120000000",
+  "email": "test@example.com",
+  "linkedInUrl": "https://linkedin.com/in/example",
+  "aboutMeFa": "برنامه‌نویس پایتون با تمرکز روی API",
+  "aboutMeEn": null,
+  "birthDate": "1995-01-01T00:00:00",
+  "workExprience": {
+   "skipped": false,
+   "listOfWorkExpriences": [
+    {
+     "id": 11,
+     "companyFa": "شرکت الف",
+     "companyEn": "A Co",
+     "roleTitleFa": "توسعه‌دهنده بک‌اند",
+     "roleTitleEn": "Backend Developer",
+     "startYear": 1401,
+     "startMonth": 3,
+     "finishYear": null,
+     "finishMonth": null,
+     "isMyCurrentJob": true,
+     "achievementsDescFa": "طراحی سرویس پرداخت",
+     "achievementsDescEn": null,
+     "seniority": {
+      "id": 98,
+      "titleFa": "کارشناس",
+      "titleEn": "Expert"
+     }
+    },
+    {
+     "id": 12,
+     "companyFa": "",
+     "companyEn": "B Co",
+     "roleTitleFa": null,
+     "roleTitleEn": "Junior Developer",
+     "startYear": 1399,
+     "startMonth": 1,
+     "finishYear": 1401,
+     "finishMonth": 2,
+     "isMyCurrentJob": false,
+     "achievementsDescFa": null,
+     "achievementsDescEn": null,
+     "seniority": null
+    }
+   ]
+  },
+  "language": {
+   "skipped": false,
+   "listOfLanguages": [
+    {
+     "id": 2,
+     "titleFa": "انگلیسی",
+     "titleEn": "English",
+     "skillLevel": {
+      "id": 129,
+      "titleFa": "متوسط",
+      "titleEn": "Intermediate"
+     }
+    }
+   ]
+  },
+  "education": {
+   "skipped": false,
+   "listOfEducations": [
+    {
+     "id": 21,
+     "titleFa": "دانشگاه نمونه",
+     "titleEn": null,
+     "startYear": 1394,
+     "finishYear": 1398,
+     "isRemaining": false,
+     "academicField": {
+      "id": 1300,
+      "titleFa": "مهندسی کامپیوتر",
+      "titleEn": "Computer Engineering"
+     },
+     "degreeLevel": {
+      "id": 3,
+      "titleFa": "کارشناسی",
+      "titleEn": "Bachelor"
+     }
+    }
+   ]
+  },
+  "software": {
+   "skipped": false,
+   "listOfSoftwareSkills": [
+    {
+     "id": 131,
+     "titleFa": "Python",
+     "titleEn": "Python",
+     "skillLevel": {
+      "id": 125,
+      "titleFa": "پیشرفته",
+      "titleEn": "Advanced"
+     }
+    },
+    {
+     "id": 132,
+     "titleFa": "Docker",
+     "titleEn": "Docker",
+     "skillLevel": {
+      "id": 124,
+      "titleFa": "متوسط",
+      "titleEn": "Intermediate"
+     }
+    }
+   ]
+  },
+  "listOfOtherSkills": [
+   {
+    "id": 397240,
+    "tagSkillId": 5,
+    "title": "Django",
+    "isPersian": false,
+    "order": 1
+   },
+   {
+    "id": 397241,
+    "tagSkillId": 0,
+    "title": "کار تیمی",
+    "isPersian": true,
+    "order": 2
+   }
+  ],
+  "lastUpdate": "۲۲ آذر ۱۴۰۵",
+  "lastActivity": "۲۲ آذر ۱۴۰۵"
+ }
+}

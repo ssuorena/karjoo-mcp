@@ -1,0 +1,1464 @@
+{
+ "traceId": null,
+ "isSuccess": true,
+ "statusCode": 0,
+ "message": "عملیات با موفقیت انجام شد",
+ "data": [
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-tehran",
+     "province": {
+      "id": 17,
+      "title": "تهران"
+     },
+     "regionGroups": [],
+     "id": 8,
+     "title": "تمامی شهرهای تهران"
+    },
+    {
+     "urlParameter": "tehran",
+     "province": {
+      "id": 17,
+      "title": "تهران"
+     },
+     "regionGroups": [
+      {
+       "urlParameter": "tehran-shomal",
+       "city": {
+        "id": 320,
+        "title": "تهران"
+       },
+       "province": {
+        "id": 17,
+        "title": "تهران"
+       },
+       "id": 1087,
+       "title": "شمال"
+      }
+     ],
+     "id": 231,
+     "title": "تهران"
+    },
+    {
+     "urlParameter": "pardis",
+     "province": {
+      "id": 17,
+      "title": "تهران"
+     },
+     "regionGroups": [],
+     "id": 116,
+     "title": "پردیس"
+    },
+    {
+     "urlParameter": "rey",
+     "province": {
+      "id": 17,
+      "title": "تهران"
+     },
+     "regionGroups": [],
+     "id": 240,
+     "title": "ری"
+    }
+   ],
+   "id": 17,
+   "title": "تهران"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-isfahan",
+     "province": {
+      "id": 14,
+      "title": "اصفهان"
+     },
+     "regionGroups": [],
+     "id": 5,
+     "title": "تمامی شهرهای اصفهان"
+    },
+    {
+     "urlParameter": "isfahan",
+     "province": {
+      "id": 14,
+      "title": "اصفهان"
+     },
+     "regionGroups": [],
+     "id": 121,
+     "title": "اصفهان"
+    },
+    {
+     "urlParameter": "kashan",
+     "province": {
+      "id": 14,
+      "title": "اصفهان"
+     },
+     "regionGroups": [],
+     "id": 148,
+     "title": "کاشان"
+    },
+    {
+     "urlParameter": "shahinshahr",
+     "province": {
+      "id": 14,
+      "title": "اصفهان"
+     },
+     "regionGroups": [],
+     "id": 124,
+     "title": "شاهین شهر (میمه)"
+    }
+   ],
+   "id": 14,
+   "title": "اصفهان"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-alborz",
+     "province": {
+      "id": 41,
+      "title": "البرز"
+     },
+     "regionGroups": [],
+     "id": 32,
+     "title": "تمامی شهرهای البرز"
+    },
+    {
+     "urlParameter": "kamalshahr",
+     "province": {
+      "id": 41,
+      "title": "البرز"
+     },
+     "regionGroups": [],
+     "id": 419,
+     "title": "کمالشهر"
+    },
+    {
+     "urlParameter": "karaj",
+     "province": {
+      "id": 41,
+      "title": "البرز"
+     },
+     "regionGroups": [],
+     "id": 254,
+     "title": "کرج"
+    },
+    {
+     "urlParameter": "fardis-karaj",
+     "province": {
+      "id": 41,
+      "title": "البرز"
+     },
+     "regionGroups": [],
+     "id": 642,
+     "title": "فردیس کرج"
+    }
+   ],
+   "id": 41,
+   "title": "البرز"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-khorasan-razavi",
+     "province": {
+      "id": 21,
+      "title": "خراسان رضوی"
+     },
+     "regionGroups": [],
+     "id": 12,
+     "title": "تمامی شهرهای خراسان رضوی"
+    },
+    {
+     "urlParameter": "mashhad",
+     "province": {
+      "id": 21,
+      "title": "خراسان رضوی"
+     },
+     "regionGroups": [],
+     "id": 338,
+     "title": "مشهد"
+    },
+    {
+     "urlParameter": "sabzevar",
+     "province": {
+      "id": 21,
+      "title": "خراسان رضوی"
+     },
+     "regionGroups": [],
+     "id": 310,
+     "title": "سبزوار"
+    },
+    {
+     "urlParameter": "neyshaboor",
+     "province": {
+      "id": 21,
+      "title": "خراسان رضوی"
+     },
+     "regionGroups": [],
+     "id": 347,
+     "title": "نیشابور"
+    }
+   ],
+   "id": 21,
+   "title": "خراسان رضوی"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-fars",
+     "province": {
+      "id": 26,
+      "title": "فارس"
+     },
+     "regionGroups": [],
+     "id": 17,
+     "title": "تمامی شهرهای فارس"
+    },
+    {
+     "urlParameter": "shiraz",
+     "province": {
+      "id": 26,
+      "title": "فارس"
+     },
+     "regionGroups": [],
+     "id": 477,
+     "title": "شیراز"
+    },
+    {
+     "urlParameter": "marvdasht",
+     "province": {
+      "id": 26,
+      "title": "فارس"
+     },
+     "regionGroups": [],
+     "id": 497,
+     "title": "مرودشت"
+    },
+    {
+     "urlParameter": "doshman-ziary",
+     "province": {
+      "id": 26,
+      "title": "فارس"
+     },
+     "regionGroups": [],
+     "id": 634,
+     "title": "دشمن زیاری"
+    }
+   ],
+   "id": 26,
+   "title": "فارس"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-ghom",
+     "province": {
+      "id": 28,
+      "title": "قم"
+     },
+     "regionGroups": [],
+     "id": 19,
+     "title": "تمامی شهرهای قم"
+    },
+    {
+     "urlParameter": "qom",
+     "province": {
+      "id": 28,
+      "title": "قم"
+     },
+     "regionGroups": [],
+     "id": 251,
+     "title": "قم"
+    },
+    {
+     "urlParameter": "salafchegan",
+     "province": {
+      "id": 28,
+      "title": "قم"
+     },
+     "regionGroups": [],
+     "id": 380,
+     "title": "سلفچگان"
+    },
+    {
+     "urlParameter": "jafariyeh",
+     "province": {
+      "id": 28,
+      "title": "قم"
+     },
+     "regionGroups": [],
+     "id": 265,
+     "title": "جعفریه"
+    }
+   ],
+   "id": 28,
+   "title": "قم"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-ghazvin",
+     "province": {
+      "id": 27,
+      "title": "قزوین"
+     },
+     "regionGroups": [],
+     "id": 18,
+     "title": "تمامی شهرهای قزوین"
+    },
+    {
+     "urlParameter": "ghazvin",
+     "province": {
+      "id": 27,
+      "title": "قزوین"
+     },
+     "regionGroups": [],
+     "id": 413,
+     "title": "قزوین"
+    },
+    {
+     "urlParameter": "oj",
+     "province": {
+      "id": 27,
+      "title": "قزوین"
+     },
+     "regionGroups": [],
+     "id": 260,
+     "title": "اوج"
+    },
+    {
+     "urlParameter": "alvand",
+     "province": {
+      "id": 27,
+      "title": "قزوین"
+     },
+     "regionGroups": [],
+     "id": 256,
+     "title": "الوند"
+    }
+   ],
+   "id": 27,
+   "title": "قزوین"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-mazandaran",
+     "province": {
+      "id": 36,
+      "title": "مازندران"
+     },
+     "regionGroups": [],
+     "id": 27,
+     "title": "تمامی شهرهای مازندران"
+    },
+    {
+     "urlParameter": "sari",
+     "province": {
+      "id": 36,
+      "title": "مازندران"
+     },
+     "regionGroups": [],
+     "id": 575,
+     "title": "ساری"
+    },
+    {
+     "urlParameter": "amol",
+     "province": {
+      "id": 36,
+      "title": "مازندران"
+     },
+     "regionGroups": [],
+     "id": 566,
+     "title": "آمل"
+    },
+    {
+     "urlParameter": "babol",
+     "province": {
+      "id": 36,
+      "title": "مازندران"
+     },
+     "regionGroups": [],
+     "id": 568,
+     "title": "بابل"
+    }
+   ],
+   "id": 36,
+   "title": "مازندران"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-kerman",
+     "province": {
+      "id": 30,
+      "title": "کرمان"
+     },
+     "regionGroups": [],
+     "id": 21,
+     "title": "تمامی شهرهای کرمان"
+    },
+    {
+     "urlParameter": "kerman",
+     "province": {
+      "id": 30,
+      "title": "کرمان"
+     },
+     "regionGroups": [],
+     "id": 530,
+     "title": "کرمان"
+    },
+    {
+     "urlParameter": "roodbar-jonoob",
+     "province": {
+      "id": 30,
+      "title": "کرمان"
+     },
+     "regionGroups": [],
+     "id": 631,
+     "title": "رودبار جنوب"
+    },
+    {
+     "urlParameter": "baft",
+     "province": {
+      "id": 30,
+      "title": "کرمان"
+     },
+     "regionGroups": [],
+     "id": 518,
+     "title": "بافت"
+    }
+   ],
+   "id": 30,
+   "title": "کرمان"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-azarbayjan-sharghi",
+     "province": {
+      "id": 11,
+      "title": "آذربایجان شرقی"
+     },
+     "regionGroups": [],
+     "id": 2,
+     "title": "تمامی شهرهای آذربایجان شرقی"
+    },
+    {
+     "urlParameter": "tabriz",
+     "province": {
+      "id": 11,
+      "title": "آذربایجان شرقی"
+     },
+     "regionGroups": [],
+     "id": 50,
+     "title": "تبریز"
+    },
+    {
+     "urlParameter": "mamaghan",
+     "province": {
+      "id": 11,
+      "title": "آذربایجان شرقی"
+     },
+     "regionGroups": [],
+     "id": 38,
+     "title": "ممقان"
+    },
+    {
+     "urlParameter": "khosro-shahr",
+     "province": {
+      "id": 11,
+      "title": "آذربایجان شرقی"
+     },
+     "regionGroups": [],
+     "id": 39,
+     "title": "خسرو شهر"
+    }
+   ],
+   "id": 11,
+   "title": "آذربایجان شرقی"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-gilan",
+     "province": {
+      "id": 34,
+      "title": "گیلان"
+     },
+     "regionGroups": [],
+     "id": 25,
+     "title": "تمامی شهرهای گیلان"
+    },
+    {
+     "urlParameter": "rasht",
+     "province": {
+      "id": 34,
+      "title": "گیلان"
+     },
+     "regionGroups": [],
+     "id": 545,
+     "title": "رشت"
+    },
+    {
+     "urlParameter": "bandar-anzali",
+     "province": {
+      "id": 34,
+      "title": "گیلان"
+     },
+     "regionGroups": [],
+     "id": 541,
+     "title": "بندرانزلی"
+    },
+    {
+     "urlParameter": "astara",
+     "province": {
+      "id": 34,
+      "title": "گیلان"
+     },
+     "regionGroups": [],
+     "id": 539,
+     "title": "آستارا"
+    }
+   ],
+   "id": 34,
+   "title": "گیلان"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-yazd",
+     "province": {
+      "id": 40,
+      "title": "یزد"
+     },
+     "regionGroups": [],
+     "id": 31,
+     "title": "تمامی شهرهای یزد"
+    },
+    {
+     "urlParameter": "yazd",
+     "province": {
+      "id": 40,
+      "title": "یزد"
+     },
+     "regionGroups": [],
+     "id": 628,
+     "title": "یزد"
+    },
+    {
+     "urlParameter": "ardakan",
+     "province": {
+      "id": 40,
+      "title": "یزد"
+     },
+     "regionGroups": [],
+     "id": 620,
+     "title": "اردکان"
+    },
+    {
+     "urlParameter": "meybod",
+     "province": {
+      "id": 40,
+      "title": "یزد"
+     },
+     "regionGroups": [],
+     "id": 621,
+     "title": "میبد"
+    }
+   ],
+   "id": 40,
+   "title": "یزد"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-khoozestan",
+     "province": {
+      "id": 22,
+      "title": "خوزستان"
+     },
+     "regionGroups": [],
+     "id": 13,
+     "title": "تمامی شهرهای خوزستان"
+    },
+    {
+     "urlParameter": "ahvaz",
+     "province": {
+      "id": 22,
+      "title": "خوزستان"
+     },
+     "regionGroups": [],
+     "id": 354,
+     "title": "اهواز"
+    },
+    {
+     "urlParameter": "bandar-mahshar",
+     "province": {
+      "id": 22,
+      "title": "خوزستان"
+     },
+     "regionGroups": [],
+     "id": 362,
+     "title": "بندر ماهشهر"
+    },
+    {
+     "urlParameter": "bandar-imam-khomeini",
+     "province": {
+      "id": 22,
+      "title": "خوزستان"
+     },
+     "regionGroups": [],
+     "id": 211,
+     "title": "بندر امام خمینی"
+    }
+   ],
+   "id": 22,
+   "title": "خوزستان"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-markazi",
+     "province": {
+      "id": 37,
+      "title": "مرکزی"
+     },
+     "regionGroups": [],
+     "id": 28,
+     "title": "تمامی شهرهای مرکزی"
+    },
+    {
+     "urlParameter": "arak",
+     "province": {
+      "id": 37,
+      "title": "مرکزی"
+     },
+     "regionGroups": [],
+     "id": 593,
+     "title": "اراک"
+    },
+    {
+     "urlParameter": "sarband",
+     "province": {
+      "id": 37,
+      "title": "مرکزی"
+     },
+     "regionGroups": [],
+     "id": 629,
+     "title": "سربند"
+    },
+    {
+     "urlParameter": "industrial-city-noobran",
+     "province": {
+      "id": 37,
+      "title": "مرکزی"
+     },
+     "regionGroups": [],
+     "id": 643,
+     "title": "شهرک صنعتی نوبران"
+    }
+   ],
+   "id": 37,
+   "title": "مرکزی"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-azarbayjan-gharbi",
+     "province": {
+      "id": 12,
+      "title": "آذربایجان غربی"
+     },
+     "regionGroups": [],
+     "id": 3,
+     "title": "تمامی شهرهای آذربایجان غربی"
+    },
+    {
+     "urlParameter": "oroomieh",
+     "province": {
+      "id": 12,
+      "title": "آذربایجان غربی"
+     },
+     "regionGroups": [],
+     "id": 92,
+     "title": "ارومیه"
+    },
+    {
+     "urlParameter": "silvana",
+     "province": {
+      "id": 12,
+      "title": "آذربایجان غربی"
+     },
+     "regionGroups": [],
+     "id": 457,
+     "title": "سیلوانا"
+    },
+    {
+     "urlParameter": "soomaye-baradoost",
+     "province": {
+      "id": 12,
+      "title": "آذربایجان غربی"
+     },
+     "regionGroups": [],
+     "id": 459,
+     "title": "صومای برادوست"
+    }
+   ],
+   "id": 12,
+   "title": "آذربایجان غربی"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-ardabil",
+     "province": {
+      "id": 13,
+      "title": "اردبیل"
+     },
+     "regionGroups": [],
+     "id": 4,
+     "title": "تمامی شهرهای اردبیل"
+    },
+    {
+     "urlParameter": "ardabil",
+     "province": {
+      "id": 13,
+      "title": "اردبیل"
+     },
+     "regionGroups": [],
+     "id": 40,
+     "title": "اردبیل"
+    },
+    {
+     "urlParameter": "sarein",
+     "province": {
+      "id": 13,
+      "title": "اردبیل"
+     },
+     "regionGroups": [],
+     "id": 52,
+     "title": "سرعین"
+    },
+    {
+     "urlParameter": "meshkinshahr",
+     "province": {
+      "id": 13,
+      "title": "اردبیل"
+     },
+     "regionGroups": [],
+     "id": 72,
+     "title": "مشکین شهر"
+    }
+   ],
+   "id": 13,
+   "title": "اردبیل"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-zanjan",
+     "province": {
+      "id": 23,
+      "title": "زنجان"
+     },
+     "regionGroups": [],
+     "id": 14,
+     "title": "تمامی شهرهای زنجان"
+    },
+    {
+     "urlParameter": "zanjan",
+     "province": {
+      "id": 23,
+      "title": "زنجان"
+     },
+     "regionGroups": [],
+     "id": 405,
+     "title": "زنجان"
+    },
+    {
+     "urlParameter": "abhar",
+     "province": {
+      "id": 23,
+      "title": "زنجان"
+     },
+     "regionGroups": [],
+     "id": 393,
+     "title": "ابهر"
+    },
+    {
+     "urlParameter": "saeen-ghale",
+     "province": {
+      "id": 23,
+      "title": "زنجان"
+     },
+     "regionGroups": [],
+     "id": 200,
+     "title": "صائین قلعه"
+    }
+   ],
+   "id": 23,
+   "title": "زنجان"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-semnan",
+     "province": {
+      "id": 24,
+      "title": "سمنان"
+     },
+     "regionGroups": [],
+     "id": 15,
+     "title": "تمامی شهرهای سمنان"
+    },
+    {
+     "urlParameter": "semnan",
+     "province": {
+      "id": 24,
+      "title": "سمنان"
+     },
+     "regionGroups": [],
+     "id": 417,
+     "title": "سمنان"
+    },
+    {
+     "urlParameter": "shahrood",
+     "province": {
+      "id": 24,
+      "title": "سمنان"
+     },
+     "regionGroups": [],
+     "id": 423,
+     "title": "شاهرود"
+    },
+    {
+     "urlParameter": "damghan",
+     "province": {
+      "id": 24,
+      "title": "سمنان"
+     },
+     "regionGroups": [],
+     "id": 415,
+     "title": "دامغان"
+    }
+   ],
+   "id": 24,
+   "title": "سمنان"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-ilam",
+     "province": {
+      "id": 15,
+      "title": "ایلام"
+     },
+     "regionGroups": [],
+     "id": 6,
+     "title": "تمامی شهرهای ایلام"
+    },
+    {
+     "urlParameter": "ilam",
+     "province": {
+      "id": 15,
+      "title": "ایلام"
+     },
+     "regionGroups": [],
+     "id": 166,
+     "title": "ایلام"
+    },
+    {
+     "urlParameter": "eyvan",
+     "province": {
+      "id": 15,
+      "title": "ایلام"
+     },
+     "regionGroups": [],
+     "id": 165,
+     "title": "ایوان"
+    },
+    {
+     "urlParameter": "abdanan",
+     "province": {
+      "id": 15,
+      "title": "ایلام"
+     },
+     "regionGroups": [],
+     "id": 168,
+     "title": "آبدانان"
+    }
+   ],
+   "id": 15,
+   "title": "ایلام"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-booshehr",
+     "province": {
+      "id": 16,
+      "title": "بوشهر"
+     },
+     "regionGroups": [],
+     "id": 7,
+     "title": "تمامی شهرهای بوشهر"
+    },
+    {
+     "urlParameter": "booshehr",
+     "province": {
+      "id": 16,
+      "title": "بوشهر"
+     },
+     "regionGroups": [],
+     "id": 209,
+     "title": "بوشهر"
+    },
+    {
+     "urlParameter": "jam",
+     "province": {
+      "id": 16,
+      "title": "بوشهر"
+     },
+     "regionGroups": [],
+     "id": 224,
+     "title": "جم"
+    },
+    {
+     "urlParameter": "sadabad",
+     "province": {
+      "id": 16,
+      "title": "بوشهر"
+     },
+     "regionGroups": [],
+     "id": 433,
+     "title": "سعدآباد"
+    }
+   ],
+   "id": 16,
+   "title": "بوشهر"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-chaharmahal-&-bakhtiari",
+     "province": {
+      "id": 18,
+      "title": "چهارمحال و بختیاری"
+     },
+     "regionGroups": [],
+     "id": 9,
+     "title": "تمامی شهرهای چهارمحال و بختیاری"
+    },
+    {
+     "urlParameter": "shahrekord",
+     "province": {
+      "id": 18,
+      "title": "چهارمحال و بختیاری"
+     },
+     "regionGroups": [],
+     "id": 266,
+     "title": "شهرکرد"
+    },
+    {
+     "urlParameter": "khanmirza",
+     "province": {
+      "id": 18,
+      "title": "چهارمحال و بختیاری"
+     },
+     "regionGroups": [],
+     "id": 463,
+     "title": "خانمیرزا"
+    },
+    {
+     "urlParameter": "falard",
+     "province": {
+      "id": 18,
+      "title": "چهارمحال و بختیاری"
+     },
+     "regionGroups": [],
+     "id": 464,
+     "title": "فلارد"
+    }
+   ],
+   "id": 18,
+   "title": "چهارمحال و بختیاری"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-khorasan-shomali",
+     "province": {
+      "id": 19,
+      "title": "خراسان شمالی"
+     },
+     "regionGroups": [],
+     "id": 10,
+     "title": "تمامی شهرهای خراسان شمالی"
+    },
+    {
+     "urlParameter": "bojnord",
+     "province": {
+      "id": 19,
+      "title": "خراسان شمالی"
+     },
+     "regionGroups": [],
+     "id": 279,
+     "title": "بجنورد"
+    },
+    {
+     "urlParameter": "ashkhaneh",
+     "province": {
+      "id": 19,
+      "title": "خراسان شمالی"
+     },
+     "regionGroups": [],
+     "id": 182,
+     "title": "اشخانه"
+    },
+    {
+     "urlParameter": "razojergolan",
+     "province": {
+      "id": 19,
+      "title": "خراسان شمالی"
+     },
+     "regionGroups": [],
+     "id": 180,
+     "title": "رازوجرگلان"
+    }
+   ],
+   "id": 19,
+   "title": "خراسان شمالی"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-khorasan-jonoobi",
+     "province": {
+      "id": 20,
+      "title": "خراسان جنوبی"
+     },
+     "regionGroups": [],
+     "id": 11,
+     "title": "تمامی شهرهای خراسان جنوبی"
+    },
+    {
+     "urlParameter": "birjand",
+     "province": {
+      "id": 20,
+      "title": "خراسان جنوبی"
+     },
+     "regionGroups": [],
+     "id": 284,
+     "title": "بیرجند"
+    },
+    {
+     "urlParameter": "tabas",
+     "province": {
+      "id": 20,
+      "title": "خراسان جنوبی"
+     },
+     "regionGroups": [],
+     "id": 316,
+     "title": "طبس"
+    },
+    {
+     "urlParameter": "ferdows",
+     "province": {
+      "id": 20,
+      "title": "خراسان جنوبی"
+     },
+     "regionGroups": [],
+     "id": 319,
+     "title": "فردوس"
+    }
+   ],
+   "id": 20,
+   "title": "خراسان جنوبی"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-sistan-&-baluchestan",
+     "province": {
+      "id": 25,
+      "title": "سیستان و بلوچستان"
+     },
+     "regionGroups": [],
+     "id": 16,
+     "title": "تمامی شهرهای سیستان و بلوچستان"
+    },
+    {
+     "urlParameter": "zahedan",
+     "province": {
+      "id": 25,
+      "title": "سیستان و بلوچستان"
+     },
+     "regionGroups": [],
+     "id": 444,
+     "title": "زاهدان"
+    },
+    {
+     "urlParameter": "zabol",
+     "province": {
+      "id": 25,
+      "title": "سیستان و بلوچستان"
+     },
+     "regionGroups": [],
+     "id": 440,
+     "title": "زابل"
+    },
+    {
+     "urlParameter": "hirmand",
+     "province": {
+      "id": 25,
+      "title": "سیستان و بلوچستان"
+     },
+     "regionGroups": [],
+     "id": 198,
+     "title": "هیرمند"
+    }
+   ],
+   "id": 25,
+   "title": "سیستان و بلوچستان"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-kordestan",
+     "province": {
+      "id": 29,
+      "title": "کردستان"
+     },
+     "regionGroups": [],
+     "id": 20,
+     "title": "تمامی شهرهای کردستان"
+    },
+    {
+     "urlParameter": "sanandaj",
+     "province": {
+      "id": 29,
+      "title": "کردستان"
+     },
+     "regionGroups": [],
+     "id": 513,
+     "title": "سنندج"
+    },
+    {
+     "urlParameter": "saghez",
+     "province": {
+      "id": 29,
+      "title": "کردستان"
+     },
+     "regionGroups": [],
+     "id": 510,
+     "title": "سقز"
+    },
+    {
+     "urlParameter": "divandarreh",
+     "province": {
+      "id": 29,
+      "title": "کردستان"
+     },
+     "regionGroups": [],
+     "id": 511,
+     "title": "دیواندره"
+    }
+   ],
+   "id": 29,
+   "title": "کردستان"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-kermanshah",
+     "province": {
+      "id": 31,
+      "title": "کرمانشاه"
+     },
+     "regionGroups": [],
+     "id": 22,
+     "title": "تمامی شهرهای کرمانشاه"
+    },
+    {
+     "urlParameter": "kermanshah",
+     "province": {
+      "id": 31,
+      "title": "کرمانشاه"
+     },
+     "regionGroups": [],
+     "id": 186,
+     "title": "کرمانشاه"
+    },
+    {
+     "urlParameter": "tazeabad",
+     "province": {
+      "id": 31,
+      "title": "کرمانشاه"
+     },
+     "regionGroups": [],
+     "id": 291,
+     "title": "تازه اباد"
+    },
+    {
+     "urlParameter": "gilangharb",
+     "province": {
+      "id": 31,
+      "title": "کرمانشاه"
+     },
+     "regionGroups": [],
+     "id": 206,
+     "title": "گیلانغرب"
+    }
+   ],
+   "id": 31,
+   "title": "کرمانشاه"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-kohgilooye-&-boyerahmad",
+     "province": {
+      "id": 32,
+      "title": "کهگیلویه و بویر احمد"
+     },
+     "regionGroups": [],
+     "id": 23,
+     "title": "تمامی شهرهای کهگیلویه و بویر احمد"
+    },
+    {
+     "urlParameter": "yasooj",
+     "province": {
+      "id": 32,
+      "title": "کهگیلویه و بویر احمد"
+     },
+     "regionGroups": [],
+     "id": 534,
+     "title": "بویر احمد(یاسوج)"
+    },
+    {
+     "urlParameter": "gachsaran",
+     "province": {
+      "id": 32,
+      "title": "کهگیلویه و بویر احمد"
+     },
+     "regionGroups": [],
+     "id": 538,
+     "title": "گچساران"
+    },
+    {
+     "urlParameter": "dena",
+     "province": {
+      "id": 32,
+      "title": "کهگیلویه و بویر احمد"
+     },
+     "regionGroups": [],
+     "id": 533,
+     "title": "دنا"
+    }
+   ],
+   "id": 32,
+   "title": "کهگیلویه و بویر احمد"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-golestan",
+     "province": {
+      "id": 33,
+      "title": "گلستان"
+     },
+     "regionGroups": [],
+     "id": 24,
+     "title": "تمامی شهرهای گلستان"
+    },
+    {
+     "urlParameter": "gorgan",
+     "province": {
+      "id": 33,
+      "title": "گلستان"
+     },
+     "regionGroups": [],
+     "id": 584,
+     "title": "گرگان"
+    },
+    {
+     "urlParameter": "bandar-torkaman",
+     "province": {
+      "id": 33,
+      "title": "گلستان"
+     },
+     "regionGroups": [],
+     "id": 570,
+     "title": "بندر ترکمن"
+    },
+    {
+     "urlParameter": "gonbad-kavoos",
+     "province": {
+      "id": 33,
+      "title": "گلستان"
+     },
+     "regionGroups": [],
+     "id": 588,
+     "title": "گنبد کاووس"
+    }
+   ],
+   "id": 33,
+   "title": "گلستان"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-lorestan",
+     "province": {
+      "id": 35,
+      "title": "لرستان"
+     },
+     "regionGroups": [],
+     "id": 26,
+     "title": "تمامی شهرهای لرستان"
+    },
+    {
+     "urlParameter": "khorramabad",
+     "province": {
+      "id": 35,
+      "title": "لرستان"
+     },
+     "regionGroups": [],
+     "id": 560,
+     "title": "خرم آباد"
+    },
+    {
+     "urlParameter": "boroojerd",
+     "province": {
+      "id": 35,
+      "title": "لرستان"
+     },
+     "regionGroups": [],
+     "id": 558,
+     "title": "بروجرد"
+    },
+    {
+     "urlParameter": "alashtar",
+     "province": {
+      "id": 35,
+      "title": "لرستان"
+     },
+     "regionGroups": [],
+     "id": 301,
+     "title": "الشتر"
+    }
+   ],
+   "id": 35,
+   "title": "لرستان"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-hormozgan",
+     "province": {
+      "id": 38,
+      "title": "هرمزگان"
+     },
+     "regionGroups": [],
+     "id": 29,
+     "title": "تمامی شهرهای هرمزگان"
+    },
+    {
+     "urlParameter": "bandar-abbas",
+     "province": {
+      "id": 38,
+      "title": "هرمزگان"
+     },
+     "regionGroups": [],
+     "id": 606,
+     "title": "بندرعباس"
+    },
+    {
+     "urlParameter": "kish",
+     "province": {
+      "id": 38,
+      "title": "هرمزگان"
+     },
+     "regionGroups": [],
+     "id": 34,
+     "title": "کیش"
+    },
+    {
+     "urlParameter": "aboomoosa",
+     "province": {
+      "id": 38,
+      "title": "هرمزگان"
+     },
+     "regionGroups": [],
+     "id": 604,
+     "title": "ابوموسی"
+    }
+   ],
+   "id": 38,
+   "title": "هرمزگان"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "all-cities-of-hamedan",
+     "province": {
+      "id": 39,
+      "title": "همدان"
+     },
+     "regionGroups": [],
+     "id": 30,
+     "title": "تمامی شهرهای همدان"
+    },
+    {
+     "urlParameter": "hamedan",
+     "province": {
+      "id": 39,
+      "title": "همدان"
+     },
+     "regionGroups": [],
+     "id": 619,
+     "title": "همدان"
+    },
+    {
+     "urlParameter": "gharve-darjazin",
+     "province": {
+      "id": 39,
+      "title": "همدان"
+     },
+     "regionGroups": [],
+     "id": 373,
+     "title": "قروه درجزین"
+    },
+    {
+     "urlParameter": "samen",
+     "province": {
+      "id": 39,
+      "title": "همدان"
+     },
+     "regionGroups": [],
+     "id": 374,
+     "title": "سامن"
+    }
+   ],
+   "id": 39,
+   "title": "همدان"
+  },
+  {
+   "children": [
+    {
+     "urlParameter": "abroad",
+     "province": {
+      "id": 0,
+      "title": "خارج کشور"
+     },
+     "regionGroups": [],
+     "id": 0,
+     "title": "تمامی شهرهای خارج کشور"
+    }
+   ],
+   "id": 0,
+   "title": "خارج کشور"
+  }
+ ]
+}

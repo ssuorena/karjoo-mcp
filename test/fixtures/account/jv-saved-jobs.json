@@ -1,0 +1,73 @@
+{
+ "traceId": null,
+ "isSuccess": true,
+ "statusCode": 0,
+ "message": "عملیات با موفقیت انجام شد",
+ "data": {
+  "count": 1,
+  "jobPosts": [
+   {
+    "id": 503,
+    "title": "Data Engineer",
+    "isPersian": true,
+    "userJobPostInfo": {
+     "matchingScore": 0,
+     "isBookmarked": false,
+     "isApplied": true,
+     "hasHighChanceBadge": false
+    },
+    "properties": {
+     "isInternship": false,
+     "isRemote": false,
+     "requiredRelatedExperienceYears": 2
+    },
+    "company": {
+     "id": 454,
+     "nameFa": "شرکت ه",
+     "nameEn": "X"
+    },
+    "location": {
+     "province": {
+      "titleFa": "تهران"
+     },
+     "city": {
+      "titleFa": "تهران"
+     }
+    },
+    "jobCategories": [
+     {
+      "id": 1,
+      "title": null,
+      "titleFa": "برنامه‌نویسی",
+      "titleEn": null
+     }
+    ],
+    "benefits": [],
+    "workType": {
+     "id": 1,
+     "title": null,
+     "titleFa": "تمام وقت",
+     "titleEn": null
+    },
+    "seniorityLevel": {
+     "id": 1,
+     "title": null,
+     "titleFa": "کارشناس",
+     "titleEn": null
+    },
+    "salary": null,
+    "industry": null,
+    "firstActivationTime": {
+     "date": "2026-10-01T09:00:00Z"
+    },
+    "activationTime": {
+     "date": "2026-10-01T09:00:00Z"
+    },
+    "expireTime": {
+     "isExpired": false,
+     "date": "2026-11-30T09:00:00Z"
+    }
+   }
+  ]
+ }
+}

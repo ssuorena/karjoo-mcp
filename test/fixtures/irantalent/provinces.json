@@ -1,0 +1,30 @@
+[
+ {
+  "id": 1,
+  "title": "Outside of Iran",
+  "title_farsi": "خارج از ایران",
+  "slug": "outside-of-iran",
+  "subscriber": 5
+ },
+ {
+  "id": 216,
+  "title": "Tehran",
+  "title_farsi": "تهران",
+  "slug": "tehran",
+  "subscriber": "1821"
+ },
+ {
+  "id": 217,
+  "title": "Alborz",
+  "title_farsi": "البرز",
+  "slug": "alborz",
+  "subscriber": "96"
+ },
+ {
+  "id": 233,
+  "title": "Khorasan, Razavi",
+  "title_farsi": "خراسان رضوی",
+  "slug": "khorasan-razavi",
+  "subscriber": "50"
+ }
+]

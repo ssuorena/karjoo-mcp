@@ -1,0 +1,26 @@
+[
+ {
+  "id": 606,
+  "title": "Software Development, Programming & AI",
+  "title_farsi": "توسعه نرم افزار/ برنامه نویسی، هوش مصنوعی",
+  "slug": "software-development-programming-artificial-intelligence"
+ },
+ {
+  "id": 616,
+  "title": "Sales & Business Development",
+  "title_farsi": "فروش و توسعه کسب‌وکار",
+  "slug": "sales-business-development"
+ },
+ {
+  "id": 617,
+  "title": "Field Sales",
+  "title_farsi": "فروش حضوری و ویزیتوری",
+  "slug": "field-sales"
+ },
+ {
+  "id": 596,
+  "title": "Marketing",
+  "title_farsi": "بازاریابی، برند، دیجیتال مارکتینگ، سئو",
+  "slug": "marketing-branding-digital-marketing-seo"
+ }
+]

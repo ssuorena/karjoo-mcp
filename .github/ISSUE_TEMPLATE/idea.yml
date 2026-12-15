@@ -1,0 +1,11 @@
+name: Idea / پیشنهاد
+description: Something you wish karjoo could do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What are you trying to do? / می‌خواهید چه کاری انجام دهید؟
+      description: The task matters more than the solution. / خود کار مهم‌تر از راه‌حل است.
+    validations:
+      required: true

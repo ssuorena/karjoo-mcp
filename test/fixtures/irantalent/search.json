@@ -1,0 +1,246 @@
+{
+ "data": {
+  "total": "62",
+  "current_page": 1,
+  "per_page": "30",
+  "last_page": 3,
+  "data": [
+   {
+    "id": 9001,
+    "title": "Data Engineer",
+    "title_farsi": "مهندس داده",
+    "slug": "data-engineer",
+    "created_at": "2026-12-15",
+    "lived_at": "2026-12-15 09:44:19",
+    "expired_at": null,
+    "is_boosted": false,
+    "role_description": null,
+    "role_description_farsi": "متن کوتاه",
+    "location_text": "Tehran",
+    "location_text_farsi": "تهران",
+    "is_show_salary": true,
+    "language": "fa",
+    "work_type": "on_site",
+    "salary_from": 800000000,
+    "salary_to": 1000000000,
+    "job_category": [
+     {
+      "id": 606,
+      "title": "Software Development",
+      "title_farsi": "توسعه نرم افزار/ برنامه نویسی، هوش مصنوعی",
+      "slug": "software-development-programming-artificial-intelligence"
+     }
+    ],
+    "is_anonymous": false,
+    "employer": {
+     "id": 1,
+     "name": "Sample Pardaz",
+     "name_farsi": "نمونه پرداز",
+     "slug": "sample-pardaz"
+    },
+    "brand_data": {
+     "uuid": "11111111-1111-4111-8111-111111111111",
+     "name_fa": "نمونه پرداز",
+     "name_en": "Sample Pardaz"
+    },
+    "location": {
+     "id": 216,
+     "title": "Tehran",
+     "title_farsi": "تهران",
+     "parent": {
+      "id": 2
+     }
+    },
+    "seniority": [
+     {
+      "id": 273,
+      "title": "Experienced professional",
+      "title_farsi": "کارشناس ارشد / متخصص",
+      "slug": "experienced-professional"
+     }
+    ],
+    "employment_type": {
+     "id": 186,
+     "title": "Full Time",
+     "title_farsi": "تمام وقت",
+     "slug": "Full-Time-employment-type"
+    }
+   },
+   {
+    "id": 9002,
+    "title": "Sales Expert",
+    "title_farsi": "کارشناس فروش",
+    "slug": "sales-expert",
+    "created_at": "2026-12-15",
+    "lived_at": "2026-12-14 17:52:01",
+    "expired_at": null,
+    "is_boosted": false,
+    "role_description": null,
+    "role_description_farsi": "متن کوتاه",
+    "location_text": "Tehran",
+    "location_text_farsi": "کرج",
+    "is_show_salary": true,
+    "language": "fa",
+    "work_type": "on_site",
+    "salary_from": 1000000000,
+    "salary_to": null,
+    "job_category": [
+     {
+      "id": 606,
+      "title": "Software Development",
+      "title_farsi": "توسعه نرم افزار/ برنامه نویسی، هوش مصنوعی",
+      "slug": "software-development-programming-artificial-intelligence"
+     }
+    ],
+    "is_anonymous": false,
+    "employer": {
+     "id": 1,
+     "name": "Sample Pardaz",
+     "name_farsi": "نمونه پرداز",
+     "slug": "sample-pardaz"
+    },
+    "brand_data": {
+     "uuid": "11111111-1111-4111-8111-111111111111",
+     "name_fa": "نمونه پرداز",
+     "name_en": "Sample Pardaz"
+    },
+    "location": {
+     "id": 217,
+     "title": "Alborz",
+     "title_farsi": "البرز"
+    },
+    "seniority": [
+     {
+      "id": 273,
+      "title": "Experienced professional",
+      "title_farsi": "کارشناس ارشد / متخصص",
+      "slug": "experienced-professional"
+     }
+    ],
+    "employment_type": {
+     "id": 186,
+     "title": "Full Time",
+     "title_farsi": "تمام وقت",
+     "slug": "Full-Time-employment-type"
+    }
+   },
+   {
+    "id": 9003,
+    "title": "پژوهشگر دورکار",
+    "title_farsi": "پژوهشگر دورکار",
+    "slug": "researcher",
+    "created_at": "2026-12-15",
+    "lived_at": "2026-12-13 08:00:00",
+    "expired_at": null,
+    "is_boosted": false,
+    "role_description": null,
+    "role_description_farsi": "متن کوتاه",
+    "location_text": "Tehran",
+    "location_text_farsi": "تهران",
+    "is_show_salary": false,
+    "language": "fa",
+    "work_type": "remote",
+    "salary_from": 500000000,
+    "salary_to": 600000000,
+    "job_category": [
+     {
+      "id": 606,
+      "title": "Software Development",
+      "title_farsi": "توسعه نرم افزار/ برنامه نویسی، هوش مصنوعی",
+      "slug": "software-development-programming-artificial-intelligence"
+     }
+    ],
+    "is_anonymous": false,
+    "employer": {
+     "id": 1,
+     "name": "Sample Pardaz",
+     "name_farsi": "نمونه پرداز",
+     "slug": "sample-pardaz"
+    },
+    "brand_data": {
+     "uuid": "11111111-1111-4111-8111-111111111111",
+     "name_fa": "نمونه پرداز",
+     "name_en": "Sample Pardaz"
+    },
+    "location": {
+     "id": 216,
+     "title": "Tehran",
+     "title_farsi": "تهران",
+     "parent": {
+      "id": 2
+     }
+    },
+    "seniority": [
+     {
+      "id": 273,
+      "title": "Experienced professional",
+      "title_farsi": "کارشناس ارشد / متخصص",
+      "slug": "experienced-professional"
+     }
+    ],
+    "employment_type": {
+     "id": 186,
+     "title": "Full Time",
+     "title_farsi": "تمام وقت",
+     "slug": "Full-Time-employment-type"
+    }
+   },
+   {
+    "id": 9004,
+    "title": "Production Manager",
+    "title_farsi": "مدیر تولید",
+    "slug": "production-manager",
+    "created_at": "2026-12-15",
+    "lived_at": "2026-12-15 09:44:19",
+    "expired_at": null,
+    "is_boosted": false,
+    "role_description": null,
+    "role_description_farsi": "متن کوتاه",
+    "location_text": "Tehran",
+    "location_text_farsi": "تهران",
+    "is_show_salary": false,
+    "language": "fa",
+    "work_type": "hybrid",
+    "salary_from": null,
+    "salary_to": null,
+    "job_category": [
+     {
+      "id": 606,
+      "title": "Software Development",
+      "title_farsi": "توسعه نرم افزار/ برنامه نویسی، هوش مصنوعی",
+      "slug": "software-development-programming-artificial-intelligence"
+     }
+    ],
+    "is_anonymous": true,
+    "employer": {
+     "id": 2,
+     "name": "A leading company",
+     "name_farsi": "یک شرکت دارویی"
+    },
+    "brand_data": null,
+    "location": {
+     "id": 216,
+     "title": "Tehran",
+     "title_farsi": "تهران",
+     "parent": {
+      "id": 2
+     }
+    },
+    "seniority": [
+     {
+      "id": 273,
+      "title": "Experienced professional",
+      "title_farsi": "کارشناس ارشد / متخصص",
+      "slug": "experienced-professional"
+     }
+    ],
+    "employment_type": {
+     "id": 186,
+     "title": "Full Time",
+     "title_farsi": "تمام وقت",
+     "slug": "Full-Time-employment-type"
+    }
+   }
+  ]
+ }
+}

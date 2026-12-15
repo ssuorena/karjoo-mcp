@@ -1,0 +1,31 @@
+name: Something does not work / چیزی کار نمی‌کند
+description: A wrong result, an error, or a site that changed
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or Persian. **Do not paste** cookies, the HTTP mode address, or text from your resume. They are private.
+
+        فارسی یا انگلیسی بنویسید. کوکی، آدرس حالت HTTP یا متن رزومه‌تان را **اینجا نگذارید**؛ این‌ها خصوصی‌اند.
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you ask, and what happened? / چه خواستید و چه شد؟
+      description: Include the error text if there is one. / اگر خطایی آمد، متنش را هم بیاورید.
+    validations:
+      required: true
+  - type: dropdown
+    id: site
+    attributes:
+      label: Site / سایت
+      options: [Jobvision, Jobinja, IranTalent, Tajrobewiki, More than one, Not related to a site]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: karjoo-mcp version and your app / نسخه و برنامه‌ی شما
+      placeholder: 0.7.1, Claude Code, macOS
+    validations:
+      required: true

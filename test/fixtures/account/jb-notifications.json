@@ -1,0 +1,25 @@
+{
+ "total": 2,
+ "per_page": 5,
+ "current_page": 1,
+ "last_page": 1,
+ "next_page_url": null,
+ "data": [
+  {
+   "id": 47306666,
+   "read": 0,
+   "message": "وضعیت درخواست شما برای «برنامه‌نویس پایتون» به «بررسی‌شده» تغییر کرد.",
+   "readable_type": "application_status_change",
+   "link": "https://jobinja.ir/jobs/applied/SHbqD",
+   "how_long_ago": "۲ ساعت پیش"
+  },
+  {
+   "id": 47306600,
+   "read": 1,
+   "message": "پیام جدید از کارفرما",
+   "readable_type": "application_message",
+   "link": "https://jobinja.ir/jobs/applied/QwErT",
+   "how_long_ago": "۳ روز پیش"
+  }
+ ]
+}

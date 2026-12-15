@@ -1,0 +1,74 @@
+{
+  "traceId": null,
+  "isSuccess": true,
+  "statusCode": 0,
+  "message": "عملیات با موفقیت انجام شد",
+  "data": {
+    "cvProgressPercentage": 95,
+    "cvEnProgressPercentage": 60,
+    "isBasicInfoComplete": true,
+    "isWorkExperienceComplete": true,
+    "isEducationComplete": true,
+    "isLanguageComplete": true,
+    "isSoftwareComplete": true,
+    "basicInfoDefects": [
+      {
+        "id": null,
+        "title": null,
+        "items": [
+          {
+            "id": null,
+            "title": null,
+            "fieldName": "aboutMeFa",
+            "isValid": false,
+            "message": "درباره من"
+          },
+          {
+            "id": null,
+            "title": null,
+            "fieldName": "telephone",
+            "isValid": true,
+            "message": null
+          }
+        ]
+      }
+    ],
+    "educationDefects": [
+      {
+        "id": 21,
+        "title": "دانشگاه نمونه",
+        "items": [
+          {
+            "id": 21,
+            "title": "دانشگاه نمونه",
+            "fieldName": "averageGrade",
+            "isValid": false,
+            "message": "معدل"
+          }
+        ]
+      }
+    ],
+    "workExperienceDefects": [
+      {
+        "id": 11,
+        "title": "توسعه‌دهنده بک‌اند",
+        "items": [
+          {
+            "id": 11,
+            "title": "توسعه‌دهنده بک‌اند",
+            "fieldName": "achievements",
+            "isValid": true,
+            "message": null
+          },
+          {
+            "id": null,
+            "title": "توسعه‌دهنده بک‌اند",
+            "fieldName": "RoleTitleEn",
+            "isValid": false,
+            "message": "عنوان شغلی (انگلیسی)"
+          }
+        ]
+      }
+    ]
+  }
+}

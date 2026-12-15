@@ -1,0 +1,132 @@
+{
+ "traceId": null,
+ "isSuccess": true,
+ "statusCode": 0,
+ "message": "عملیات با موفقیت انجام شد",
+ "data": [
+  {
+   "id": 601,
+   "title": "Python Developer",
+   "isPersian": true,
+   "userJobPostInfo": {
+    "matchingScore": 87,
+    "isBookmarked": false,
+    "isApplied": false,
+    "hasHighChanceBadge": false
+   },
+   "properties": {
+    "isInternship": false,
+    "isRemote": false,
+    "requiredRelatedExperienceYears": 2
+   },
+   "company": {
+    "id": 454,
+    "nameFa": "شرکت و",
+    "nameEn": "X"
+   },
+   "location": {
+    "province": {
+     "titleFa": "تهران"
+    },
+    "city": {
+     "titleFa": "تهران"
+    }
+   },
+   "jobCategories": [
+    {
+     "id": 1,
+     "title": null,
+     "titleFa": "برنامه‌نویسی",
+     "titleEn": null
+    }
+   ],
+   "benefits": [],
+   "workType": {
+    "id": 1,
+    "title": null,
+    "titleFa": "تمام وقت",
+    "titleEn": null
+   },
+   "seniorityLevel": {
+    "id": 1,
+    "title": null,
+    "titleFa": "کارشناس",
+    "titleEn": null
+   },
+   "salary": null,
+   "industry": null,
+   "firstActivationTime": {
+    "date": "2026-10-01T09:00:00Z"
+   },
+   "activationTime": {
+    "date": "2026-10-01T09:00:00Z"
+   },
+   "expireTime": {
+    "isExpired": false,
+    "date": "2026-11-30T09:00:00Z"
+   }
+  },
+  {
+   "id": 602,
+   "title": "Django Developer",
+   "isPersian": true,
+   "userJobPostInfo": {
+    "matchingScore": 0,
+    "isBookmarked": false,
+    "isApplied": false,
+    "hasHighChanceBadge": false
+   },
+   "properties": {
+    "isInternship": false,
+    "isRemote": false,
+    "requiredRelatedExperienceYears": 2
+   },
+   "company": {
+    "id": 454,
+    "nameFa": "شرکت ز",
+    "nameEn": "X"
+   },
+   "location": {
+    "province": {
+     "titleFa": "تهران"
+    },
+    "city": {
+     "titleFa": "تهران"
+    }
+   },
+   "jobCategories": [
+    {
+     "id": 1,
+     "title": null,
+     "titleFa": "برنامه‌نویسی",
+     "titleEn": null
+    }
+   ],
+   "benefits": [],
+   "workType": {
+    "id": 1,
+    "title": null,
+    "titleFa": "تمام وقت",
+    "titleEn": null
+   },
+   "seniorityLevel": {
+    "id": 1,
+    "title": null,
+    "titleFa": "کارشناس",
+    "titleEn": null
+   },
+   "salary": null,
+   "industry": null,
+   "firstActivationTime": {
+    "date": "2026-10-01T09:00:00Z"
+   },
+   "activationTime": {
+    "date": "2026-10-01T09:00:00Z"
+   },
+   "expireTime": {
+    "isExpired": false,
+    "date": "2026-11-30T09:00:00Z"
+   }
+  }
+ ]
+}

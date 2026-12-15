@@ -1,0 +1,83 @@
+{
+ "traceId": null,
+ "isSuccess": true,
+ "statusCode": 0,
+ "message": "عملیات با موفقیت انجام شد",
+ "data": {
+  "scoreOfAge": null,
+  "scoreOfMilitary": null,
+  "matchConfigureSoftware": {
+   "weight": "55",
+   "expectedValue": [
+    {
+     "softwareName": "PostgreSQL",
+     "softwareDegree": "مقدماتی"
+    },
+    {
+     "softwareName": "Python",
+     "softwareDegree": "متوسط"
+    },
+    {
+     "softwareName": "Git",
+     "softwareDegree": "متوسط"
+    },
+    {
+     "softwareName": "Django",
+     "softwareDegree": "متوسط"
+    },
+    {
+     "softwareName": "REST API",
+     "softwareDegree": "متوسط"
+    },
+    {
+     "softwareName": "Redis",
+     "softwareDegree": "متوسط"
+    },
+    {
+     "softwareName": "Docker",
+     "softwareDegree": "متوسط"
+    }
+   ],
+   "expectedValueEn": [
+    {
+     "softwareName": "PostgreSQL",
+     "softwareDegree": "Basic"
+    },
+    {
+     "softwareName": "Python",
+     "softwareDegree": "Intermediate"
+    },
+    {
+     "softwareName": "Git",
+     "softwareDegree": "Intermediate"
+    },
+    {
+     "softwareName": "Django",
+     "softwareDegree": "Intermediate"
+    },
+    {
+     "softwareName": "REST API",
+     "softwareDegree": "Intermediate"
+    },
+    {
+     "softwareName": "Redis",
+     "softwareDegree": "Intermediate"
+    },
+    {
+     "softwareName": "Docker",
+     "softwareDegree": "Intermediate"
+    }
+   ]
+  },
+  "scoreOfLanguage": null,
+  "scoreOfLocality": null,
+  "scoreOfWorkExperienceInJobCategory": {
+   "weight": "25",
+   "expectedValue": "3 سال سابقه کار در گروه شغلی مشابه",
+   "expectedValueEn": "3 years experience in similar position"
+  },
+  "scoreOfWorkExperienceInIndustry": null,
+  "scoreOfSeniorityLevel": null,
+  "scoreOfUniversityDegree": null
+ }
+}

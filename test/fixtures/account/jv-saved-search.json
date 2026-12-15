@@ -1,0 +1,26 @@
+{
+ "traceId": null,
+ "isSuccess": true,
+ "statusCode": 0,
+ "message": "عملیات با موفقیت انجام شد",
+ "data": [
+  {
+   "announcement": true,
+   "mobileNumber": null,
+   "email": null,
+   "createdAt": "2026-11-01T10:00:00",
+   "id": 1749332,
+   "name": "پایتون دورکاری",
+   "searchModel": {
+    "keyword": "python",
+    "isRemote": true,
+    "workTypes": [],
+    "locationWrapper": null,
+    "salaryRanges": [],
+    "workExperiences": []
+   },
+   "lastSeen": "2026-12-12T10:00:00",
+   "canBeUsedWithLastSeenFilter": true
+  }
+ ]
+}

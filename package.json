@@ -1,0 +1,61 @@
+{
+  "name": "karjoo-mcp",
+  "version": "0.7.1",
+  "description": "Job hunting in Iran from your AI assistant: an MCP server for Jobvision, Jobinja and IranTalent. Search, fit, salaries, companies and tailored resumes; you send each application yourself. | دستیار کاریابی برای جاب‌ویژن، جابینجا و ایران‌تلنت",
+  "type": "module",
+  "homepage": "https://github.com/ssuorena/karjoo-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/ssuorena/karjoo-mcp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ssuorena/karjoo-mcp.git"
+  },
+  "bin": {
+    "karjoo-mcp": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "skills",
+    "docs/*.md",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test --experimental-strip-types \"test/**/*.test.ts\"",
+    "smoke": "node --experimental-strip-types scripts/smoke.ts",
+    "contract": "node --experimental-strip-types scripts/contract.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "cheerio": "^1.2.0",
+    "playwright-core": "^1.66.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  },
+  "optionalDependencies": {
+    "@napi-rs/keyring": "^2.1.2"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "jobvision",
+    "jobinja",
+    "irantalent",
+    "iran",
+    "jobs",
+    "resume",
+    "persian",
+    "karjoo"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "traceId": null,
+ "isSuccess": true,
+ "statusCode": 0,
+ "message": "عملیات با موفقیت انجام شد",
+ "data": {
+  "applyCount": 2,
+  "allApplicationsCount": 0,
+  "acceptedCount": 0,
+  "rejectedCount": 0,
+  "checkingCount": 0,
+  "notDecidedCount": 0,
+  "canceledCount": 0,
+  "closedJobPostCount": 2
+ }
+}

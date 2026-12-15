@@ -1,0 +1,1420 @@
+{
+ "data": {
+  "skills": [
+   {
+    "id": 876,
+    "name": "اصول و فنون مذاکره",
+    "job_count": 1
+   },
+   {
+    "id": 737,
+    "name": "فروش و بازاریابی",
+    "job_count": 2
+   },
+   {
+    "id": 2755,
+    "name": "فروش",
+    "job_count": 3
+   },
+   {
+    "id": 1878,
+    "name": "مالی و حسابداری",
+    "job_count": 4
+   },
+   {
+    "id": 676,
+    "name": "تولید محتوا",
+    "job_count": 5
+   },
+   {
+    "id": 970,
+    "name": "شبکه های اجتماعی",
+    "job_count": 6
+   },
+   {
+    "id": 1195,
+    "name": "امور اداری",
+    "job_count": 7
+   },
+   {
+    "id": 4166,
+    "name": "امور مالی",
+    "job_count": 8
+   },
+   {
+    "id": 1511,
+    "name": "پیگیری امور",
+    "job_count": 9
+   },
+   {
+    "id": 1607,
+    "name": "ارتباط با مشتری",
+    "job_count": 10
+   }
+  ],
+  "job_categories": [
+   {
+    "id": 2,
+    "name": "فروش و بازاریابی",
+    "job_count": 11
+   },
+   {
+    "id": 1,
+    "name": "وب،‌ برنامه‌نویسی و نرم‌افزار",
+    "job_count": 12
+   },
+   {
+    "id": 4,
+    "name": "مالی و حسابداری",
+    "job_count": 13
+   },
+   {
+    "id": 10,
+    "name": "تولید و مدیریت محتوا",
+    "job_count": 14
+   },
+   {
+    "id": 7,
+    "name": "مسئول دفتر، اجرائی و اداری",
+    "job_count": 15
+   },
+   {
+    "id": 38,
+    "name": "دیجیتال مارکتینگ",
+    "job_count": 16
+   },
+   {
+    "id": 5,
+    "name": "پشتیبانی و امور مشتریان",
+    "job_count": 17
+   },
+   {
+    "id": 6,
+    "name": "IT / DevOps / Server",
+    "job_count": 18
+   },
+   {
+    "id": 3,
+    "name": "طراحی",
+    "job_count": 19
+   },
+   {
+    "id": 41,
+    "name": "کارگر ساده، نیروی خدماتی",
+    "job_count": 20
+   },
+   {
+    "id": 8,
+    "name": "منابع انسانی و کارگزینی",
+    "job_count": 21
+   },
+   {
+    "id": 49,
+    "name": "حوزه‌ سینما و تصویر",
+    "job_count": 22
+   },
+   {
+    "id": 22,
+    "name": "خرید و بازرگانی",
+    "job_count": 23
+   },
+   {
+    "id": 16,
+    "name": "آموزش",
+    "job_count": 24
+   },
+   {
+    "id": 35,
+    "name": "مهندسی برق و الکترونیک",
+    "job_count": 25
+   },
+   {
+    "id": 12,
+    "name": "مدیر محصول",
+    "job_count": 26
+   },
+   {
+    "id": 29,
+    "name": "مهندسی عمران و معماری",
+    "job_count": 27
+   },
+   {
+    "id": 28,
+    "name": "مهندسی صنایع و مدیریت صنعتی",
+    "job_count": 28
+   },
+   {
+    "id": 39,
+    "name": "تکنسین فنی، تعمیرکار",
+    "job_count": 29
+   },
+   {
+    "id": 15,
+    "name": "انبارداری",
+    "job_count": 30
+   },
+   {
+    "id": 17,
+    "name": "پزشکی،‌ پرستاری و دارویی",
+    "job_count": 31
+   },
+   {
+    "id": 18,
+    "name": "تحقیق بازار و تحلیل اقتصادی",
+    "job_count": 32
+   },
+   {
+    "id": 34,
+    "name": "هتلداری",
+    "job_count": 33
+   },
+   {
+    "id": 32,
+    "name": "مهندسی مکانیک و هوافضا",
+    "job_count": 34
+   },
+   {
+    "id": 24,
+    "name": "گردشگری",
+    "job_count": 35
+   },
+   {
+    "id": 37,
+    "name": "تحقیق و توسعه",
+    "job_count": 36
+   },
+   {
+    "id": 20,
+    "name": "حمل و نقل",
+    "job_count": 37
+   },
+   {
+    "id": 40,
+    "name": "کارگر ماهر، کارگر صنعتی",
+    "job_count": 38
+   },
+   {
+    "id": 9,
+    "name": "کارشناس حقوقی،‌ وکالت",
+    "job_count": 39
+   },
+   {
+    "id": 25,
+    "name": "مدیریت بیمه",
+    "job_count": 40
+   },
+   {
+    "id": 47,
+    "name": "راننده، پیک موتوری",
+    "job_count": 41
+   },
+   {
+    "id": 23,
+    "name": "صنایع غذایی",
+    "job_count": 42
+   },
+   {
+    "id": 11,
+    "name": "روابط عمومی",
+    "job_count": 43
+   },
+   {
+    "id": 42,
+    "name": "نگهبان",
+    "job_count": 44
+   },
+   {
+    "id": 33,
+    "name": "مهندسی نساجی، طراحی پارچه و لباس",
+    "job_count": 45
+   },
+   {
+    "id": 31,
+    "name": "مهندسی معدن و متالورژی",
+    "job_count": 46
+   },
+   {
+    "id": 19,
+    "name": "ترجمه",
+    "job_count": 47
+   },
+   {
+    "id": 14,
+    "name": "HSE",
+    "job_count": 48
+   },
+   {
+    "id": 26,
+    "name": "مهندسی پزشکی",
+    "job_count": 49
+   },
+   {
+    "id": 44,
+    "name": "علوم زیستی و آزمایشگاهی",
+    "job_count": 50
+   },
+   {
+    "id": 27,
+    "name": "مهندسی شیمی و نفت",
+    "job_count": 51
+   },
+   {
+    "id": 45,
+    "name": "تربیت بدنی",
+    "job_count": 52
+   },
+   {
+    "id": 43,
+    "name": "شیمی، داروسازی",
+    "job_count": 53
+   },
+   {
+    "id": 48,
+    "name": "حوزه‌ موسیقی و صدا",
+    "job_count": 54
+   },
+   {
+    "id": 13,
+    "name": "CEO",
+    "job_count": 55
+   },
+   {
+    "id": 30,
+    "name": "مهندسی کشاورزی",
+    "job_count": 56
+   },
+   {
+    "id": 21,
+    "name": "خبر‌نگاری",
+    "job_count": 57
+   },
+   {
+    "id": 46,
+    "name": "مهندسی پلیمر",
+    "job_count": 58
+   }
+  ],
+  "company_categories": [
+   {
+    "id": 1,
+    "name": "کامپیوتر، فناوری اطلاعات و اینترنت",
+    "job_count": 59
+   },
+   {
+    "id": 8,
+    "name": "تولید و صنایع",
+    "job_count": 60
+   },
+   {
+    "id": 14,
+    "name": "تبلیغات، بازاریابی و برندسازی",
+    "job_count": 61
+   },
+   {
+    "id": 24,
+    "name": "خرده‌فروشی، عمده‌فروشی و فروشگاه‌های زنجیره‌ای",
+    "job_count": 62
+   },
+   {
+    "id": 5,
+    "name": "آموزش، مدارس و دانشگاه‌ها",
+    "job_count": 63
+   },
+   {
+    "id": 9,
+    "name": "خدمات درمانی، پزشکی و سلامت",
+    "job_count": 64
+   },
+   {
+    "id": 3,
+    "name": "مالی و اعتباری",
+    "job_count": 65
+   },
+   {
+    "id": 29,
+    "name": "واردات و صادرات",
+    "job_count": 66
+   },
+   {
+    "id": 6,
+    "name": "معماری و عمران",
+    "job_count": 67
+   },
+   {
+    "id": 19,
+    "name": "سرمایه‌گذاری و تحلیل کسب‌وکار",
+    "job_count": 68
+   },
+   {
+    "id": 12,
+    "name": "مخابرات و ارتباطات (تلکام)",
+    "job_count": 69
+   },
+   {
+    "id": 11,
+    "name": "رسانه و انتشارات",
+    "job_count": 70
+   },
+   {
+    "id": 27,
+    "name": "گردشگری و هتل‌ها",
+    "job_count": 71
+   },
+   {
+    "id": 13,
+    "name": "غذا و رستوران‌ها",
+    "job_count": 72
+   },
+   {
+    "id": 26,
+    "name": "حمل و نقل، لاجستیک و انبارداری",
+    "job_count": 73
+   },
+   {
+    "id": 17,
+    "name": "بانکداری",
+    "job_count": 74
+   },
+   {
+    "id": 21,
+    "name": "نفت و گاز",
+    "job_count": 75
+   },
+   {
+    "id": 25,
+    "name": "منابع انسانی",
+    "job_count": 76
+   },
+   {
+    "id": 20,
+    "name": "بیمه",
+    "job_count": 77
+   },
+   {
+    "id": 18,
+    "name": "کالای مصرفی و خوراکی",
+    "job_count": 78
+   },
+   {
+    "id": 31,
+    "name": "فرهنگی و ورزشی",
+    "job_count": 79
+   },
+   {
+    "id": 16,
+    "name": "خودروسازی",
+    "job_count": 80
+   },
+   {
+    "id": 4,
+    "name": "وکالت و حقوقی",
+    "job_count": 81
+   },
+   {
+    "id": 23,
+    "name": "املاک و مستغلات",
+    "job_count": 82
+   },
+   {
+    "id": 22,
+    "name": "نیرو",
+    "job_count": 83
+   },
+   {
+    "id": 15,
+    "name": "کشاورزی",
+    "job_count": 84
+   },
+   {
+    "id": 30,
+    "name": "استاندارد و کنترل‌کیفیت",
+    "job_count": 85
+   },
+   {
+    "id": 28,
+    "name": "سازمان‌های مردم‌نهاد (NGO)",
+    "job_count": 86
+   },
+   {
+    "id": 7,
+    "name": "دولتی",
+    "job_count": 87
+   }
+  ],
+  "locations": [
+   {
+    "id": 8,
+    "name": "تهران",
+    "job_count": 88,
+    "cities": [
+     {
+      "name": "تهران",
+      "id": 118,
+      "province_id": 8,
+      "job_count": 89
+     },
+     {
+      "name": "اسلامشهر",
+      "id": 115,
+      "province_id": 8,
+      "job_count": 90
+     },
+     {
+      "name": "ری",
+      "id": 122,
+      "province_id": 8,
+      "job_count": 91
+     },
+     {
+      "name": "شهر رباط کریم",
+      "id": 124,
+      "province_id": 8,
+      "job_count": 92
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "name": "خراسان رضوی",
+    "job_count": 93,
+    "cities": [
+     {
+      "name": "مشهد",
+      "id": 171,
+      "province_id": 11,
+      "job_count": 94
+     },
+     {
+      "name": "نیشابور",
+      "id": 172,
+      "province_id": 11,
+      "job_count": 95
+     },
+     {
+      "name": "سبزوار",
+      "id": 162,
+      "province_id": 11,
+      "job_count": 96
+     },
+     {
+      "name": "تربت حیدریه",
+      "id": 154,
+      "province_id": 11,
+      "job_count": 97
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "name": "اصفهان",
+    "job_count": 98,
+    "cities": [
+     {
+      "name": "اصفهان",
+      "id": 57,
+      "province_id": 4,
+      "job_count": 99
+     },
+     {
+      "name": "کاشان",
+      "id": 74,
+      "province_id": 4,
+      "job_count": 100
+     },
+     {
+      "name": "شاهین شهر",
+      "id": 67,
+      "province_id": 4,
+      "job_count": 101
+     },
+     {
+      "name": "سمیرم",
+      "id": 66,
+      "province_id": 4,
+      "job_count": 102
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "name": "البرز",
+    "job_count": 103,
+    "cities": [
+     {
+      "name": "کرج",
+      "id": 88,
+      "province_id": 5,
+      "job_count": 104
+     },
+     {
+      "name": "هشتگرد",
+      "id": 91,
+      "province_id": 5,
+      "job_count": 105
+     },
+     {
+      "name": "نظرآباد",
+      "id": 90,
+      "province_id": 5,
+      "job_count": 106
+     },
+     {
+      "name": "گلستان تهران",
+      "id": 89,
+      "province_id": 5,
+      "job_count": 107
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "name": "فارس",
+    "job_count": 108,
+    "cities": [
+     {
+      "name": "شیراز",
+      "id": 262,
+      "province_id": 17,
+      "job_count": 109
+     },
+     {
+      "name": "جهرم",
+      "id": 245,
+      "province_id": 17,
+      "job_count": 110
+     },
+     {
+      "name": "خرامه",
+      "id": 248,
+      "province_id": 17,
+      "job_count": 111
+     },
+     {
+      "name": "مرودشت",
+      "id": 282,
+      "province_id": 17,
+      "job_count": 112
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "name": "مازندران",
+    "job_count": 113,
+    "cities": [
+     {
+      "name": "ساری",
+      "id": 404,
+      "province_id": 27,
+      "job_count": 114
+     },
+     {
+      "name": "بابل",
+      "id": 393,
+      "province_id": 27,
+      "job_count": 115
+     },
+     {
+      "name": "آمل",
+      "id": 392,
+      "province_id": 27,
+      "job_count": 116
+     },
+     {
+      "name": "بابلسر",
+      "id": 394,
+      "province_id": 27,
+      "job_count": 117
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "name": "قم",
+    "job_count": 118,
+    "cities": [
+     {
+      "name": "قم",
+      "id": 298,
+      "province_id": 19,
+      "job_count": 119
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "name": "گیلان",
+    "job_count": 120,
+    "cities": [
+     {
+      "name": "رشت",
+      "id": 366,
+      "province_id": 25,
+      "job_count": 121
+     },
+     {
+      "name": "بندرانزلی",
+      "id": 364,
+      "province_id": 25,
+      "job_count": 122
+     },
+     {
+      "name": "لاهیجان",
+      "id": 375,
+      "province_id": 25,
+      "job_count": 123
+     },
+     {
+      "name": "صومعه سرا",
+      "id": 372,
+      "province_id": 25,
+      "job_count": 124
+     }
+    ]
+   },
+   {
+    "id": 1,
+    "name": "آذربایجان شرقی",
+    "job_count": 125,
+    "cities": [
+     {
+      "name": "تبریز",
+      "id": 7,
+      "province_id": 1,
+      "job_count": 126
+     },
+     {
+      "name": "اسکو",
+      "id": 2,
+      "province_id": 1,
+      "job_count": 127
+     },
+     {
+      "name": "جلفا",
+      "id": 9,
+      "province_id": 1,
+      "job_count": 128
+     },
+     {
+      "name": "سراب",
+      "id": 10,
+      "province_id": 1,
+      "job_count": 129
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "name": "خوزستان",
+    "job_count": 130,
+    "cities": [
+     {
+      "name": "اهواز",
+      "id": 182,
+      "province_id": 13,
+      "job_count": 131
+     },
+     {
+      "name": "امیدیه",
+      "id": 180,
+      "province_id": 13,
+      "job_count": 132
+     },
+     {
+      "name": "بندر ماهشهر",
+      "id": 186,
+      "province_id": 13,
+      "job_count": 133
+     },
+     {
+      "name": "دزفول",
+      "id": 190,
+      "province_id": 13,
+      "job_count": 134
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "name": "یزد",
+    "job_count": 135,
+    "cities": [
+     {
+      "name": "یزد",
+      "id": 453,
+      "province_id": 31,
+      "job_count": 136
+     },
+     {
+      "name": "اردکان",
+      "id": 446,
+      "province_id": 31,
+      "job_count": 137
+     },
+     {
+      "name": "بافق",
+      "id": 448,
+      "province_id": 31,
+      "job_count": 138
+     },
+     {
+      "name": "تفت",
+      "id": 449,
+      "province_id": 31,
+      "job_count": 139
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "name": "کرمان",
+    "job_count": 140,
+    "cities": [
+     {
+      "name": "کرمان",
+      "id": 317,
+      "province_id": 21,
+      "job_count": 141
+     },
+     {
+      "name": "سیرجان",
+      "id": 316,
+      "province_id": 21,
+      "job_count": 142
+     },
+     {
+      "name": "رفسنجان",
+      "id": 314,
+      "province_id": 21,
+      "job_count": 143
+     },
+     {
+      "name": "بافت",
+      "id": 309,
+      "province_id": 21,
+      "job_count": 144
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "name": "گلستان",
+    "job_count": 145,
+    "cities": [
+     {
+      "name": "گرگان",
+      "id": 353,
+      "province_id": 24,
+      "job_count": 146
+     },
+     {
+      "name": "آق قلا",
+      "id": 338,
+      "province_id": 24,
+      "job_count": 147
+     },
+     {
+      "name": "گنبد کاووس",
+      "id": 355,
+      "province_id": 24,
+      "job_count": 148
+     },
+     {
+      "name": "آزاد شهر",
+      "id": 337,
+      "province_id": 24,
+      "job_count": 149
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "name": "هرمزگان",
+    "job_count": 150,
+    "cities": [
+     {
+      "name": "بندرعباس",
+      "id": 429,
+      "province_id": 29,
+      "job_count": 151
+     },
+     {
+      "name": "قشم",
+      "id": 434,
+      "province_id": 29,
+      "job_count": 152
+     },
+     {
+      "name": "کیش",
+      "id": 435,
+      "province_id": 29,
+      "job_count": 153
+     },
+     {
+      "name": "بستک",
+      "id": 426,
+      "province_id": 29,
+      "job_count": 154
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "name": "آذربایجان غربی",
+    "job_count": 155,
+    "cities": [
+     {
+      "name": "ارومیه",
+      "id": 26,
+      "province_id": 2,
+      "job_count": 156
+     },
+     {
+      "name": "خوی",
+      "id": 33,
+      "province_id": 2,
+      "job_count": 157
+     },
+     {
+      "name": "میاندوآب",
+      "id": 42,
+      "province_id": 2,
+      "job_count": 158
+     },
+     {
+      "name": "ماکو",
+      "id": 40,
+      "province_id": 2,
+      "job_count": 159
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "name": "مرکزی",
+    "job_count": 160,
+    "cities": [
+     {
+      "name": "اراک",
+      "id": 416,
+      "province_id": 28,
+      "job_count": 161
+     },
+     {
+      "name": "ساوه",
+      "id": 420,
+      "province_id": 28,
+      "job_count": 162
+     },
+     {
+      "name": "تفرش",
+      "id": 417,
+      "province_id": 28,
+      "job_count": 163
+     },
+     {
+      "name": "محلات",
+      "id": 422,
+      "province_id": 28,
+      "job_count": 164
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "name": "قزوین",
+    "job_count": 165,
+    "cities": [
+     {
+      "name": "قزوین",
+      "id": 296,
+      "province_id": 18,
+      "job_count": 166
+     },
+     {
+      "name": "البرز",
+      "id": 293,
+      "province_id": 18,
+      "job_count": 167
+     },
+     {
+      "name": "آبیک",
+      "id": 292,
+      "province_id": 18,
+      "job_count": 168
+     },
+     {
+      "name": "بوئین زهرا",
+      "id": 294,
+      "province_id": 18,
+      "job_count": 169
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "name": "کرمانشاه",
+    "job_count": 170,
+    "cities": [
+     {
+      "name": "کرمانشاه",
+      "id": 328,
+      "province_id": 22,
+      "job_count": 171
+     },
+     {
+      "name": "کنگاور",
+      "id": 329,
+      "province_id": 22,
+      "job_count": 172
+     },
+     {
+      "name": "اسلام آباد غرب",
+      "id": 320,
+      "province_id": 22,
+      "job_count": 173
+     },
+     {
+      "name": "پاوه",
+      "id": 321,
+      "province_id": 22,
+      "job_count": 174
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "name": "سیستان و بلوچستان",
+    "job_count": 175,
+    "cities": [
+     {
+      "name": "زاهدان",
+      "id": 222,
+      "province_id": 16,
+      "job_count": 176
+     },
+     {
+      "name": "چابهار",
+      "id": 218,
+      "province_id": 16,
+      "job_count": 177
+     },
+     {
+      "name": "خاش",
+      "id": 219,
+      "province_id": 16,
+      "job_count": 178
+     },
+     {
+      "name": "ایرانشهر",
+      "id": 217,
+      "province_id": 16,
+      "job_count": 179
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "name": "سمنان",
+    "job_count": 180,
+    "cities": [
+     {
+      "name": "سمنان",
+      "id": 212,
+      "province_id": 15,
+      "job_count": 181
+     },
+     {
+      "name": "دامغان",
+      "id": 210,
+      "province_id": 15,
+      "job_count": 182
+     },
+     {
+      "name": "شاهرود",
+      "id": 213,
+      "province_id": 15,
+      "job_count": 183
+     },
+     {
+      "name": "ایوانکی",
+      "id": 208,
+      "province_id": 15,
+      "job_count": 184
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "name": "همدان",
+    "job_count": 185,
+    "cities": [
+     {
+      "name": "همدان",
+      "id": 444,
+      "province_id": 30,
+      "job_count": 186
+     },
+     {
+      "name": "کبودر اهنگ",
+      "id": 441,
+      "province_id": 30,
+      "job_count": 187
+     },
+     {
+      "name": "اسدآباد",
+      "id": 437,
+      "province_id": 30,
+      "job_count": 188
+     },
+     {
+      "name": "بهار",
+      "id": 438,
+      "province_id": 30,
+      "job_count": 189
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "name": "اردبیل",
+    "job_count": 190,
+    "cities": [
+     {
+      "name": "اردبیل",
+      "id": 44,
+      "province_id": 3,
+      "job_count": 191
+     },
+     {
+      "name": "مشگین شهر",
+      "id": 51,
+      "province_id": 3,
+      "job_count": 192
+     },
+     {
+      "name": "بیله سوار",
+      "id": 45,
+      "province_id": 3,
+      "job_count": 193
+     },
+     {
+      "name": "پارس آباد",
+      "id": 46,
+      "province_id": 3,
+      "job_count": 194
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "name": "زنجان",
+    "job_count": 195,
+    "cities": [
+     {
+      "name": "زنجان",
+      "id": 205,
+      "province_id": 14,
+      "job_count": 196
+     },
+     {
+      "name": "ابهر",
+      "id": 202,
+      "province_id": 14,
+      "job_count": 197
+     },
+     {
+      "name": "خرمدره",
+      "id": 203,
+      "province_id": 14,
+      "job_count": 198
+     },
+     {
+      "name": "آب بر (طارم)",
+      "id": 201,
+      "province_id": 14,
+      "job_count": 199
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "name": "کردستان",
+    "job_count": 200,
+    "cities": [
+     {
+      "name": "سنندج",
+      "id": 304,
+      "province_id": 20,
+      "job_count": 201
+     },
+     {
+      "name": "سقز",
+      "id": 303,
+      "province_id": 20,
+      "job_count": 202
+     },
+     {
+      "name": "بانه",
+      "id": 299,
+      "province_id": 20,
+      "job_count": 203
+     },
+     {
+      "name": "بیجار",
+      "id": 300,
+      "province_id": 20,
+      "job_count": 204
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "name": "بوشهر",
+    "job_count": 205,
+    "cities": [
+     {
+      "name": "بوشهر",
+      "id": 107,
+      "province_id": 7,
+      "job_count": 206
+     },
+     {
+      "name": "عسلویه",
+      "id": 114,
+      "province_id": 7,
+      "job_count": 207
+     },
+     {
+      "name": "بندر دیلم",
+      "id": 104,
+      "province_id": 7,
+      "job_count": 208
+     },
+     {
+      "name": "آبپخش",
+      "id": 100,
+      "province_id": 7,
+      "job_count": 209
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "name": "خراسان شمالی",
+    "job_count": 210,
+    "cities": [
+     {
+      "name": "بجنورد",
+      "id": 175,
+      "province_id": 12,
+      "job_count": 211
+     },
+     {
+      "name": "شیروان",
+      "id": 177,
+      "province_id": 12,
+      "job_count": 212
+     },
+     {
+      "name": "آشخانه، مانه و سمرقان",
+      "id": 173,
+      "province_id": 12,
+      "job_count": 213
+     },
+     {
+      "name": "اسفراین",
+      "id": 174,
+      "province_id": 12,
+      "job_count": 214
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "name": "چهارمحال بختیاری",
+    "job_count": 215,
+    "cities": [
+     {
+      "name": "شهرکرد",
+      "id": 137,
+      "province_id": 9,
+      "job_count": 216
+     },
+     {
+      "name": "لردگان",
+      "id": 139,
+      "province_id": 9,
+      "job_count": 217
+     },
+     {
+      "name": "اردل",
+      "id": 133,
+      "province_id": 9,
+      "job_count": 218
+     },
+     {
+      "name": "بروجن",
+      "id": 134,
+      "province_id": 9,
+      "job_count": 219
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "name": "لرستان",
+    "job_count": 220,
+    "cities": [
+     {
+      "name": "خرم آباد",
+      "id": 387,
+      "province_id": 26,
+      "job_count": 221
+     },
+     {
+      "name": "بروجرد",
+      "id": 385,
+      "province_id": 26,
+      "job_count": 222
+     },
+     {
+      "name": "ازنا",
+      "id": 382,
+      "province_id": 26,
+      "job_count": 223
+     },
+     {
+      "name": "الشتر",
+      "id": 383,
+      "province_id": 26,
+      "job_count": 224
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "name": "کهکیلویه و بویراحمد",
+    "job_count": 225,
+    "cities": [
+     {
+      "name": "گچساران",
+      "id": 335,
+      "province_id": 23,
+      "job_count": 226
+     },
+     {
+      "name": "یاسوج",
+      "id": 336,
+      "province_id": 23,
+      "job_count": 227
+     },
+     {
+      "name": "دهدشت",
+      "id": 332,
+      "province_id": 23,
+      "job_count": 228
+     },
+     {
+      "name": "دوگنبدان",
+      "id": 333,
+      "province_id": 23,
+      "job_count": 229
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "name": "خراسان جنوبی",
+    "job_count": 230,
+    "cities": [
+     {
+      "name": "بیرجند",
+      "id": 141,
+      "province_id": 10,
+      "job_count": 231
+     },
+     {
+      "name": "طبس",
+      "id": 146,
+      "province_id": 10,
+      "job_count": 232
+     },
+     {
+      "name": "بشرویه",
+      "id": 140,
+      "province_id": 10,
+      "job_count": 233
+     },
+     {
+      "name": "خضری",
+      "id": 142,
+      "province_id": 10,
+      "job_count": 234
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "name": "ایلام",
+    "job_count": 235,
+    "cities": [
+     {
+      "name": "ایلام",
+      "id": 93,
+      "province_id": 6,
+      "job_count": 236
+     },
+     {
+      "name": "آبدانان",
+      "id": 92,
+      "province_id": 6,
+      "job_count": 237
+     },
+     {
+      "name": "ایوان",
+      "id": 94,
+      "province_id": 6,
+      "job_count": 238
+     },
+     {
+      "name": "دره شهر",
+      "id": 95,
+      "province_id": 6,
+      "job_count": 239
+     }
+    ]
+   }
+  ],
+  "company_sizes": [
+   {
+    "id": 10,
+    "machine_name": "1-person"
+   },
+   {
+    "id": 11,
+    "machine_name": "2-10-people"
+   },
+   {
+    "id": 12,
+    "machine_name": "11-50-people"
+   },
+   {
+    "id": 13,
+    "machine_name": "50-200-people"
+   },
+   {
+    "id": 14,
+    "machine_name": "201-500-people"
+   },
+   {
+    "id": 15,
+    "machine_name": "501-1000-people"
+   },
+   {
+    "id": 16,
+    "machine_name": "plus-1000-people"
+   }
+  ]
+ }
+}

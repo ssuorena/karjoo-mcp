@@ -1,0 +1,35 @@
+{
+ "traceId": null,
+ "isSuccess": true,
+ "statusCode": 0,
+ "message": "عملیات با موفقیت انجام شد",
+ "data": {
+  "pageNumber": 1,
+  "pageSize": 20,
+  "pageCount": 1,
+  "recordCount": 2,
+  "currentPageRecordCount": 2,
+  "data": [
+   {
+    "id": 7001,
+    "title": "رزومه شما مشاهده شد",
+    "description": "شرکت ج رزومه شما را دید.",
+    "link": "/candidate/applications",
+    "isSeen": false,
+    "categoryId": 3,
+    "createdAt": "2026-12-13T09:30:00.123",
+    "createdAtFaBeauty": "۲۲ آذر"
+   },
+   {
+    "id": 7002,
+    "title": "پیشنهاد ویژه",
+    "description": "اشتراک ویژه",
+    "link": "https://jobvision.ir/landing/x",
+    "isSeen": true,
+    "categoryId": 24,
+    "createdAt": "2026-12-10T08:00:00.000",
+    "createdAtFaBeauty": "۱۹ آذر"
+   }
+  ]
+ }
+}
